@@ -1,4 +1,4 @@
-# Canadian Wastewater-Based Epidemiology Data Steering Group - Terms of Reference
+# Terms of Reference
 
 For discussion
 
@@ -8,6 +8,6 @@ For discussion
 
 *Number of Members*: TBA
 
-*Reports to*: An Open Science initiative. Public Health Agency of Canada - Wastewater Epidemiology Group.
+*Reports to*: An Open Science initiative
 
 ## Background and Context
