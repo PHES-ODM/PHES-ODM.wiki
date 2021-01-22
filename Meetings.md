@@ -4,6 +4,12 @@
 
 **Location:** Teams
 
+**Attendees**
+- Doug Manuel
+
+**Regrets**
+
+
 | **Item No.** | **Item**                                                                                                                                                                                                                                                                                                                                                                                               | **Purpose**  | **Speaker** | **Time (min)** |
 |----------|----------|---------|---------|------------|
 | 1 | **Introduction** | Information | All     | 10 |
