@@ -5,10 +5,24 @@
 **Location:** Teams
 
 **Attendees**
-- Doug Manuel
+- Doug Manuel (Chair)
+- Chand Magnat
+- Audra Nagasawa
+- Wiley Jennings
+- Vince Pileggi
+- Claire Duvallet
+- Bofu Li
+- Lev Kearney
+- Aboubakar Mounchili
+- Heather Hannah
+- David Champerdon
+- Peter Vanrolleghem
+- Benjamin Trueman
 
 **Regrets**
-
+- Carolina Perez-Iracheta
+- Niels Nicholaï
+- Howard Swerdfeger
 
 | **Item No.** | **Item**                                                                                                                                                                                                                                                                                                                                                                                               | **Purpose**  | **Speaker** | **Time (min)** |
 |----------|----------|---------|---------|------------|
