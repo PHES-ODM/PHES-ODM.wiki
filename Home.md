@@ -1,5 +1,7 @@
 # Canadian Wastewater-Based Epidemiology Data Steering Group
 
-[Terms of reference](#Terms-of-Reference)
+[[Terms of reference|Terms-of-Reference]]
 
-[Meetings](#Meetings) - Agendas and minutes
+[Terms of reference](Terms-of-Reference)
+
+[Meetings](Meetings) - Agendas and minutes
