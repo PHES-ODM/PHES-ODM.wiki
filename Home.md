@@ -1,7 +1,7 @@
 # Canadian Wastewater-Based Epidemiology Data Steering Group
 
-### [Members](Steering-Group-Members.md)
+### [Members](Steering-Group-Members)
 
-### [Meetings](Meetings)
+### Meetings
 
-- [Friday, January 21, 2021](meetings/meeting-2021-01-21.md)
+- [Friday, January 21, 2021](meetings/meeting-2021-01-21)
