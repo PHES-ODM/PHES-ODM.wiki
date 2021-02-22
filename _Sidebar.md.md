@@ -1,3 +1,3 @@
 Meetings
 
-- [Friday, January 21, 2021](meetings/meeting-2021-01-21.md)
+- [January 21, 2021](meetings/meeting-2021-01-21.md)
