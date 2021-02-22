@@ -8,7 +8,7 @@
 
 #### 3. Ontario WW Data V1.0
 
-3.1. Most attendees did not review the model in detail but they will provide feedback. There was acknowledgment that until the model is widely used it is to provide feedback or identify issues. As well, users will understand that breaking changes are likely to occur during initial implementation in a rapidly our developing field of study. 
+3.1. Most attendees did not review the model in detail, but they will provide feedback. There was acknowledgment that until the model is widely used it is to provide feedback or identify issues. As well, users will understand that breaking changes are likely to occur during initial implementation in a rapidly our developing field of study. 
 
 That stated, the current model accommodates the use cases identified by the attendees. Examples of cases that were identified include multiple measurements on a single sample on different days, revising results from previously reported measures, multiple laboratories performing measures on the same sample, or at the same site, and performing measures on pooling samples. There was reassurance that the model can accommodate these scenarios. However, there is value in explaining how to use the data model for various use cases. Furthermore, the complexity comes at the cost of usability. It will be important to provide resources for implementation such as how to, use cases, and templates.
 
