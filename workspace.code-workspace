@@ -1,0 +1,14 @@
+{
+  "folders": [
+	{
+		"path": "../covid-19-wastewater"
+	},
+	{
+		"path": "."
+	},
+	{
+		"path": "../ipt.wiki"
+	}
+],
+  "settings": {}
+}
