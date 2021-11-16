@@ -9,10 +9,11 @@
 | Heather Hannah             | Government of the Northwest Territories                    | Epidemiologist                                                        |                 |
 | Bofu Li                | Dalhousie University                                       | Postdoctoral research assistant at Centre for Water Resources Studies | Bofu-L          |
 | Chand S. Mangat        | Public Health Agency of Canada / National Microbiology Lab | Research Scientist                                                    | Cmangat         |
-| Doug Manuel            | Ottawa Hospital Research Institute / University of Ottaawa | Professor, School of Epidemiology and Public Health                   | dougmanuel      |
+| Doug Manuel            | Ottawa Hospital Research Institute / the University of Ottaawa | Professor, School of Epidemiology and Public Health                   | dougmanuel      |
 | Audra Nagasawa         | Statistics Canada                                          | Unit Head                                                             | anagasawa       |
-| Niels Nicolai          | Univeristy of Laval                                        | Postdoctoral Researcher                                               | NielsNicolai    |
+| Niels Nicolai          | University of Laval                                        | Postdoctoral Researcher                                               | NielsNicolai    |
 | Carolina Perez-Ircheta | Statistics Canada                                          | Analyst                                                               | jaizkibel2      |
-| Vince Pileggi          | Ministry of Enivornment, Conservation and Parks (Ontario)  | Sr. Wastewater Engineering Advisor                                    | vincepi         |
+| Vince Pileggi          | Ministry of Environment, Conservation and Parks (Ontario)  | Sr. Wastewater Engineering Advisor                                    | vincepi         |
 | Bernd Gawlik      | European Commission, DG Joint Research Centre                             | Research Engineer                                                        | hswerdfe        |           |
-| Peter Vanrolleghem     | Univeristy of Laval                                        | Professor                                                             |                 |
+| Peter Vanrolleghem     | University of Laval                                        | Professor                                                             |                 |
+| Sorin Sion    | European Commission, DG Joint Research Centre                                     | Information technology                                                             |                 |
