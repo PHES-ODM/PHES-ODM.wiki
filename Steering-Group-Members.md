@@ -14,5 +14,5 @@
 | Niels Nicolai          | Univeristy of Laval                                        | Postdoctoral Researcher                                               | NielsNicolai    |
 | Carolina Perez-Ircheta | Statistics Canada                                          | Analyst                                                               | jaizkibel2      |
 | Vince Pileggi          | Ministry of Enivornment, Conservation and Parks (Ontario)  | Sr. Wastewater Engineering Advisor                                    | vincepi         |
-| Howard Swerdfeger      | Public Health Agency of Canada                             | Data Scientist                                                        | hswerdfe        |           |
+| Bernd Gawlik      | European Commission, DG Joint Research Centre                             | Research Engineer                                                        | hswerdfe        |           |
 | Peter Vanrolleghem     | Univeristy of Laval                                        | Professor                                                             |                 |
