@@ -10,7 +10,7 @@
 | Heather Hannah             | Government of the Northwest Territories                    | Epidemiologist                                                        |                 |
 | Bofu Li                | Dalhousie University                                       | Postdoctoral research assistant at Centre for Water Resources Studies | Bofu-L          |
 | Chand S. Mangat        | Public Health Agency of Canada / National Microbiology Lab | Research Scientist                                                    | Cmangat         |
-| Doug Manuel            | Ottawa Hospital Research Institute / the University of Ottaawa | Professor, School of Epidemiology and Public Health                   | dougmanuel      |
+| Doug Manuel            | University of Ottaawa | Professor, School of Epidemiology and Public Health                   | dougmanuel      |
 | Audra Nagasawa         | Statistics Canada                                          | Unit Head                                                             | anagasawa       |
 | Niels Nicolai          | University of Laval                                        | Postdoctoral Researcher                                               | NielsNicolai    |
 | Colleen Naugthon| University of California Merced                                          | Analyst                                                               | jaizkibel2      |
