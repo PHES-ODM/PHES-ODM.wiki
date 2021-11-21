@@ -1,8 +1,8 @@
 # Members
 
-| Member                 | Organization                                               | Position                                                              | GitHub          |
+| Member                          | Organization                                      | Position                                         | GitHub          |
 | ---------------------- | ---------------------------------------------------------- | --------------------------------------------------------------------- | --------------- |
-| David Champerdon       | Public Health Agency of Canada                             | Research Scientist - Modelling                                        | davidchampredon |
+| David Champerdon              | Public Health Agency of Canada                             | Research Scientist - Modelling                                        | davidchampredon |
 | Claire Duvallet        | Biobot                                                     | Data Scientist                                                        |                 |
 | Bernd Gawlik      | European Commission, DG Joint Research Centre                             | Research Engineer                                                        |                 |           |
 | Wiley Jennings         | Centers for Disease Control and Prevention                 | Data Lead, National Wastewater Surveillance System                    |                 |
