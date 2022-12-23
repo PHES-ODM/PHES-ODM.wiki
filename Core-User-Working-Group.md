@@ -1,0 +1,3 @@
+The main working group of the ODM is the core-user working group. The group meets regularly, with meetings held weekly between ODM developers and users. Membership of the working group is comprised of users from the Public Health Agency of Canada; the Government of Ontario Ministry of the Environment, Conservation and Parks; and the European Commission's European Research Council. These members and organizations represent the early adopters of the ODM, and have been crucial in shaping it's development.
+
+# Members
